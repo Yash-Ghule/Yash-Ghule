@@ -1,38 +1,71 @@
 # Hi, I'm Yash Ghule 👋
 
-🎓 Final year student | 💻 Aspiring Full Stack Web Developer | 🧠 Tech Explorer  
-Passionate about building impactful digital experiences, one line of code at a time.
+🎓 Final Year Student | 🚀 Aspiring DevOps & Cloud Engineer
+
+I focus on building, deploying, and managing scalable applications using modern DevOps practices.
+My goal is to bridge development and operations by creating efficient, automated, and reliable systems.
 
 ---
 
-## 🧩 What I Do
+## ⚙️ What I Do
 
-- 🧑‍💻 Build full-stack web applications 
-- ⚡ Design clean, responsive UIs with modern frameworks and libraries
-- 🤖 Experiment with AI tools and integrate LLMs (ChatGPT, Gemini, Groq)
-- 💡 Work on side projects that solve real-life problems
-- 🚀 Constantly learning new technologies — currently diving into **Node.js**, **Next.js** and **LangChain**
-
----
-
-## 🧪 Projects You Might Like
-
-| Project | Description |
-|--------|-------------|
-| [OhYs](https://30gsybdbah3dpwio.live.co.dev/) | Luxury Rental Booking Platform  |
-| [Personal AI](https://v0-minimalist-chatbot-ui.vercel.app/) | ChatGPT-inspired full-stack chatbot |
-| [UnBoundEd](https://github.com/Yash-Ghule/UnBoundEd) | Online learning platform with offline support |
-| [StoryGrid](https://storygrid.vercel.app/) | Full-stack blog platform |
-| [SideKick](https://github.com/Yash-Ghule/SideKick) | Chrome extension with dictionary & notes |
+* 🐳 Containerize applications using Docker
+* 🚀 Build and deploy scalable backend systems
+* ⚙️ Work on CI/CD pipelines for automation
+* ☁️ Explore and implement AWS services (EC2, S3, IAM)
+* 🔍 Focus on system performance, reliability, and scalability
 
 ---
 
-> 💡 I’m actively working on sharpening my GitHub presence. Most of my learning and project work so far was done privately or offline — but I’m now pushing everything to GitHub as I go.
+## 🛠 Tech Stack
 
+**Cloud & DevOps**
+
+* AWS (VPC, EC2, S3, IAM, Lambda)
+* Docker
+* GitHub Actions (CI/CD)
+* Linux
+
+**Development (Supporting Skills)**
+
+* Node.js, Next.js
+* React.js
+* JavaScript
+* Python
+* REST APIs
+
+---
+
+## 🚀 Projects
+
+| Project                                                     | Description                                                                      |
+| ----------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| [OhYs](https://30gsybdbah3dpwio.live.co.dev/)               | Scalable rental platform with backend services and deployment-ready architecture |
+| [Personal AI](https://v0-minimalist-chatbot-ui.vercel.app/) | AI chatbot with backend processing and API integrations (deployment-focused)     |
+| [UnBoundEd](https://github.com/Yash-Ghule/UnBoundEd)        | Learning platform designed with structured backend and scalability in mind       |
+| [StoryGrid](https://storygrid.vercel.app/)                  | Blog platform with modular backend and deployment-ready structure                |
+| [SideKick](https://github.com/Yash-Ghule/SideKick)          | Productivity extension with API integrations and system-focused design           |
+
+---
+
+## 📈 Current Focus
+
+* Learning Kubernetes & container orchestration
+* Exploring Infrastructure as Code (Terraform)
+* Improving CI/CD pipelines and automation workflows
+
+---
+
+> 💡 Currently transitioning my projects towards DevOps-focused implementations — including containerization, deployment pipelines, and cloud integration.
 
 ---
 
 ## 📫 Let's Connect
-- 📩 [yashghule24@gmail.com](mailto:yashghule24@gmail.com)
-- 🌐 Portfolio Website: Under development 
-- 💼 [LinkedIn](https://www.linkedin.com/in/yash-ghule-8a35b5302/)
+
+* 📩 [yashghule24@gmail.com](mailto:yashghule24@gmail.com)
+* 🌐 Portfolio Website: Under development
+* 💼 LinkedIn: https://www.linkedin.com/in/yash-ghule-8a35b5302/
+
+---
+
+⭐ *Building systems, not just applications — growing into a DevOps Engineer.*
