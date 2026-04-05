@@ -38,15 +38,16 @@ My goal is to bridge development and operations by creating efficient, automated
 
 ## 🚀 Projects
 
-| Project                                                     | Description                                                                      |
-| ----------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [OhYs](https://30gsybdbah3dpwio.live.co.dev/)               | Scalable rental platform with backend services and deployment-ready architecture |
-| [Personal AI](https://v0-minimalist-chatbot-ui.vercel.app/) | AI chatbot with backend processing and API integrations (deployment-focused)     |
-| [UnBoundEd](https://github.com/Yash-Ghule/UnBoundEd)        | Learning platform designed with structured backend and scalability in mind       |
-| [StoryGrid](https://storygrid.vercel.app/)                  | Blog platform with modular backend and deployment-ready structure                |
-| [SideKick](https://github.com/Yash-Ghule/SideKick)          | Productivity extension with API integrations and system-focused design           |
+| Project                                                                                      | Description                                                                                                                                                         |
+| -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Three-Tier Application on AWS](https://github.com/Yash-Ghule/Three-Tier-Application-on-AWS) | Deployed a scalable three-tier architecture on AWS with separate presentation, application, and database layers, focusing on cloud infrastructure and system design along with their monitoring|
+| [Two-Tier Application on AWS](https://github.com/Yash-Ghule/Two-Tier-Application-on-AWS)     | Implemented a two-tier architecture with direct communication between application and database, deployed on AWS with emphasis on simplicity and performance         |
+| [Personal AI](https://v0-minimalist-chatbot-ui.vercel.app/)                                  | AI chatbot with backend processing and API integrations (deployment-focused)                                                                                        |
+| [StoryGrid](https://storygrid.vercel.app/)                                                   | Blog platform with modular backend and deployment-ready structure                                                                                                   |
+| [SideKick](https://github.com/Yash-Ghule/SideKick)                                           | Productivity extension with API integrations and system-focused design                                                                                              |
 
 ---
+
 
 ## 📈 Current Focus
 
